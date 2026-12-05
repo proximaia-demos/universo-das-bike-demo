@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Universo das Bikes | Motos elétricas em Xerém, Duque de Caxias</title>
+<meta name="description" content="Universo das Bikes: 16 anos de tradição em veículos elétricos em Xerém, Duque de Caxias. X11, MAGIXX e mais. Receba em casa. Chame no WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://proximaia-demos.github.io/universo-das-bike-demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Universo das Bikes | Motos elétricas em Xerém, Duque de Caxias">
+<meta property="og:description" content="16 anos de tradição. X11 1000W, MAGIXX 1000W e outros modelos. Você recebe em casa.">
+<meta property="og:url" content="https://proximaia-demos.github.io/universo-das-bike-demo/">
+<meta property="og:image" content="https://proximaia-demos.github.io/universo-das-bike-demo/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Universo das Bikes","description":"Loja de veículos elétricos em Xerém, Duque de Caxias.","address":{"@type":"PostalAddress","streetAddress":"Estrada de Xerém 95","addressLocality":"Duque de Caxias","addressRegion":"RJ","postalCode":"25241-390","addressCountry":"BR"},"sameAs":["https://www.instagram.com/_universodasbikesrj_/"]}
+</script>
+<style>
+:root{
+  --bg:#05070F; --bg2:#0A0F22; --gold:#FFC632; --gold-d:#E0A500;
+  --white:#F7F9FF; --grey:#9BA3C0; --line:rgba(247,249,255,.12);
+  --font-d:'Sora',system-ui,sans-serif; --font-b:'Space Grotesk',system-ui,sans-serif;
+  --grad1:#0A0F22; --grad2:#05070F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:var(--font-b);overflow-x:hidden;line-height:1.5;transition:background .8s}
+body.m-x11{--grad1:#0A1430; --grad2:#05070F}
+body.m-magixx{--grad1:#2B0A12; --grad2:#05070F}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--font-d);line-height:1.04;letter-spacing:-.01em}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.tag{display:inline-block;font:700 11px/1 var(--font-d);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(255,198,50,.45);border-radius:999px;padding:8px 14px;background:rgba(255,198,50,.08)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 15px/1 var(--font-d);padding:16px 26px;border-radius:14px;transition:transform .25s,box-shadow .25s;will-change:transform}
+.btn svg{flex:none}
+.btn-wa{background:var(--gold);color:#05070F;box-shadow:0 10px 30px rgba(255,198,50,.28)}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(255,198,50,.45)}
+.btn-ghost{border:1px solid var(--line);color:var(--white)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.illus{font:400 10.5px/1.4 var(--font-b);color:var(--grey)}
+
+header{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(14px);background:rgba(5,7,15,.55);border-bottom:1px solid var(--line)}
+.hd{width:min(1120px,92vw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+.hd img{height:52px;width:auto;border-radius:50%}
+.hd .btn{padding:12px 18px;font-size:13px}
+
+/* hero: spatial showcase */
+#hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:110px 0 130px;background:radial-gradient(80% 70% at 50% 20%,var(--grad1),var(--grad2));transition:background .8s}
+.stars{position:absolute;inset:0;pointer-events:none}
+.stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.7;animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.85}}
+.planet{position:absolute;top:-18%;right:-12%;width:46vw;max-width:560px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 34% 32%,rgba(255,198,50,.34),rgba(20,28,60,.5) 55%,transparent 72%);filter:blur(2px);animation:orbit 26s ease-in-out infinite}
+@keyframes orbit{0%,100%{transform:translate(0,0)}50%{transform:translate(-3%,4%)}}
+.hero-in{position:relative;z-index:2;text-align:center;width:min(1120px,92vw)}
+.hero-logo{width:min(150px,34vw);border-radius:50%;margin:0 auto 20px;box-shadow:0 0 0 3px rgba(255,198,50,.5),0 18px 50px rgba(0,0,0,.6);animation:pop .9s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.8) translateY(24px)}to{opacity:1;transform:none}}
+#hero h1{font-size:clamp(34px,6.6vw,68px);font-weight:800;text-transform:uppercase;max-width:18ch;margin:0 auto 14px;animation:rise .9s .2s both}
+#hero h1 em{font-style:normal;color:var(--gold);text-shadow:0 0 34px rgba(255,198,50,.5)}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.hero-sub{color:var(--grey);font-size:clamp(15px,2.3vw,18px);max-width:46ch;margin:0 auto;animation:rise .9s .35s both}
+.hero-product{position:relative;height:min(48svh,470px);margin-top:26px;animation:rise 1s .45s both}
+.hero-product img{position:absolute;inset:0;margin:auto;max-height:100%;width:auto;max-width:min(400px,80vw);border-radius:18px;opacity:0;transform:translateY(30px) scale(.96);transition:opacity .6s,transform .6s;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.hero-product img.on{opacity:1;transform:none;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.dock{position:absolute;left:50%;bottom:22px;translate:-50% 0;z-index:5;display:flex;gap:6px;background:rgba(10,15,34,.8);border:1px solid var(--line);border-radius:999px;padding:7px;backdrop-filter:blur(14px);animation:rise 1s .7s both}
+.dock button{font:700 13px var(--font-d);color:var(--grey);background:transparent;border:0;border-radius:999px;padding:12px 20px;cursor:pointer;transition:all .3s;white-space:nowrap}
+.dock button.on{background:var(--gold);color:#05070F;box-shadow:0 6px 20px rgba(255,198,50,.35)}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px;animation:rise .9s .6s both}
+
+/* sections */
+section{position:relative;padding:110px 0}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.sec-h h2{font-size:clamp(30px,5vw,52px);font-weight:800;text-transform:uppercase}
+.sec-h h2 span{color:var(--gold)}
+.sec-h p{color:var(--grey);max-width:42ch}
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .7s cubic-bezier(.2,1,.3,1),transform .7s cubic-bezier(.2,1,.3,1)}
+.reveal.vis{opacity:1;transform:none}
+
+/* model detail */
+.mdetail{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:28px;padding:40px;overflow:hidden;position:relative}
+.mdetail+.mdetail{margin-top:28px}
+.mdetail .ph{position:relative;height:min(56svh,520px)}
+.mdetail .ph img{position:absolute;inset:0;margin:auto;max-height:100%;width:auto;max-width:100%;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.mdetail h3{font-size:clamp(28px,4vw,44px);font-weight:800;text-transform:uppercase;margin:14px 0 10px}
+.mdetail h3 span{color:var(--gold)}
+.specs{list-style:none;margin:18px 0 22px;display:grid;gap:10px}
+.specs li{display:flex;gap:10px;align-items:flex-start;color:var(--grey);font-size:15px}
+.specs li b{color:var(--white);font-weight:600}
+.specs svg{flex:none;margin-top:2px}
+.mdetail .btn{margin-top:4px}
+
+/* customers */
+#clientes{overflow:hidden;background:var(--bg2)}
+.marquee{position:relative;display:flex;gap:18px;width:max-content;animation:mq 36s linear infinite}
+.marquee:hover{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq-it{position:relative;width:min(240px,58vw);border-radius:18px;overflow:hidden;border:1px solid var(--line);flex:none}
+.mq-it img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.mq-it figcaption{position:absolute;inset:auto 0 0;padding:26px 10px 10px;font:600 10px var(--font-b);letter-spacing:.05em;color:#fff;background:linear-gradient(transparent,rgba(5,7,15,.92));text-align:center}
+
+/* why */
+.whys{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why{background:rgba(10,15,34,.6);border:1px solid var(--line);border-radius:20px;padding:28px 26px;transition:transform .3s,border-color .3s}
+.why:hover{transform:translateY(-6px);border-color:rgba(255,198,50,.45)}
+.why b{display:block;font:700 18px var(--font-d);margin:14px 0 8px;text-transform:uppercase}
+.why p{color:var(--grey);font-size:14.5px}
+.why .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:rgba(255,198,50,.12);border:1px solid rgba(255,198,50,.4)}
+
+/* contact */
+#contato{text-align:center;background:radial-gradient(60% 70% at 50% 0%,rgba(255,198,50,.13),transparent 65%)}
+#contato h2{font-size:clamp(32px,5.6vw,60px);font-weight:800;text-transform:uppercase}
+#contato h2 span{color:var(--gold)}
+#contato .addr{color:var(--grey);margin:16px auto 8px;max-width:46ch}
+#contato .addr b{color:var(--white)}
+.ct-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+
+footer{border-top:1px solid var(--line);padding:44px 0 120px;background:var(--bg)}
+.ft{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.ft img{height:54px;border-radius:50%}
+.ft .soc{display:flex;gap:12px}
+.ft .soc a{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;transition:border-color .3s,background .3s}
+.ft .soc a:hover{border-color:var(--gold);background:rgba(255,198,50,.12)}
+.ft small{display:block;color:var(--grey);font-size:11.5px;margin-top:18px;line-height:1.7}
+.ft .demo{display:block;color:var(--white);font:700 13px var(--font-d);letter-spacing:.06em;margin-top:8px}
+
+#ck{position:fixed;z-index:90;left:50%;bottom:16px;transform:translate(-50%,140%);width:min(560px,92vw);background:rgba(10,15,34,.96);border:1px solid var(--line);border-radius:18px;padding:18px 20px;backdrop-filter:blur(12px);transition:transform .5s cubic-bezier(.2,1,.3,1)}
+#ck.show{transform:translate(-50%,0)}
+#ck p{font-size:13px;color:var(--grey);margin-bottom:12px}
+#ck p b{color:var(--white)}
+#ck .row{display:flex;gap:10px}
+#ck button{flex:1;font:700 13px var(--font-d);padding:12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--white);cursor:pointer}
+#ck button.ok{background:var(--gold);border-color:var(--gold);color:#05070F}
+
+@media (max-width:860px){
+  .mdetail{grid-template-columns:1fr;padding:24px}
+  .mdetail .ph{height:52svh}
+  .whys{grid-template-columns:1fr}
+  section{padding:80px 0}
+  .hd .btn span{display:none}
+  .hd .btn{padding:12px 14px}
+  .dock{bottom:14px}
+  .dock button{padding:10px 14px;font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body class="m-x11">
+
+<header>
+  <div class="hd">
+    <a href="#hero" aria-label="Universo das Bikes - início"><img src="img/logo.png" alt="Universo das Bikes" width="512" height="512"></a>
+    <a class="btn btn-wa" href="https://wa.me/5521985685033?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Universo%20das%20Bikes%20e%20quero%20saber%20mais%20sobre%20os%20modelos." target="_blank" rel="noopener">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+      <span>Chamar no WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<!-- ABERTURA -->
+<div id="hero">
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="planet" aria-hidden="true"></div>
+  <div class="hero-in">
+    <img class="hero-logo" src="img/logo.png" alt="Logo Universo das Bikes - astronauta pilotando uma bike em volta de um planeta" width="512" height="512" fetchpriority="high">
+    <h1>O <em>universo</em> das bikes elétricas fica em Xerém</h1>
+    <p class="hero-sub">16 anos de tradição em Duque de Caxias. Você escolhe o modelo e recebe em casa, sem burocracia.</p>
+    <div class="hero-product" id="heroProduct">
+      <img class="on" src="img/x11-1.webp" alt="Scooter elétrica X11 1000W do Universo das Bikes" width="768" height="960" fetchpriority="high">
+      <img src="img/magixx-1.webp" alt="Scooter elétrica MAGIXX 1000W do Universo das Bikes" width="768" height="960" loading="lazy">
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/5521985685033?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Universo%20das%20Bikes%20e%20quero%20saber%20mais%20sobre%20os%20modelos." target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+        Chamar no WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#modelos">Conhecer os modelos</a>
+    </div>
+  </div>
+  <div class="dock" role="tablist" aria-label="Trocar modelo em destaque">
+    <button class="on" data-m="x11" role="tab" aria-selected="true">X11 1000W</button>
+    <button data-m="magixx" role="tab" aria-selected="false">MAGIXX 1000W</button>
+  </div>
+</div>
+
+<!-- MODELOS -->
+<section id="modelos">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <h2>Modelos em <span>destaque</span></h2>
+      <p>Os modelos que o Universo das Bikes mais apresenta no Instagram. Consulta de disponibilidade direto no WhatsApp.</p>
+    </div>
+
+    <article class="mdetail reveal">
+      <div class="ph"><img src="img/x11-2.webp" alt="X11 1000W, foto publicada pela loja" width="768" height="960" loading="lazy"></div>
+      <div>
+        <span class="tag">Sucesso de vendas da loja</span>
+        <h3>X11 <span>1000W</span></h3>
+        <ul class="specs">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg><span><b>Motor de 1000W</b> com velocidade de até 32 km/h</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10v4"/></svg><span><b>Bateria de lítio</b> com autonomia de até 50 km</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Autopropelida:</b> dispensa CNH e emplacamento (Res. CONTRAN 996/2023)</span></li>
+        </ul>
+        <p class="illus">Foto publicada pela loja no Instagram, com edição de fundo.</p>
+        <a class="btn btn-wa" href="https://wa.me/5521985685033?text=Ol%C3%A1!%20Vi%20a%20X11%201000W%20no%20site%20do%20Universo%20das%20Bikes%20e%20quero%20consultar%20disponibilidade." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+          Quero a X11
+        </a>
+      </div>
+    </article>
+
+    <article class="mdetail reveal">
+      <div class="ph"><img src="img/magixx-2.webp" alt="MAGIXX 1000W vermelha, foto publicada pela loja" width="768" height="960" loading="lazy"></div>
+      <div>
+        <span class="tag">Recém-chegada</span>
+        <h3>MAGIXX <span>1000W</span></h3>
+        <ul class="specs">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg><span><b>Motor de 1000W</b> para o dia a dia sem esforço</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10v4"/></svg><span><b>Bateria de lítio</b> com autonomia de até 50 km</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2"/></svg><span><b>Farol em LED</b> e visual moderno de scooter grande</span></li>
+        </ul>
+        <p class="illus">Foto publicada pela loja no Instagram, com edição de fundo.</p>
+        <a class="btn btn-wa" href="https://wa.me/5521985685033?text=Ol%C3%A1!%20Vi%20a%20MAGIXX%201000W%20no%20site%20do%20Universo%20das%20Bikes%20e%20quero%20consultar%20disponibilidade." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+          Quero a MAGIXX
+        </a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section id="clientes">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <h2>Clientes que <span>levaram</span> a deles</h2>
+      <p>Entregas reais, publicadas pela própria loja no Instagram.</p>
+    </div>
+  </div>
+  <div class="marquee reveal" id="mq">
+    <figure class="mq-it"><img src="img/c1.webp" alt="Cliente do Universo das Bikes com a scooter nova" width="600" height="800" loading="lazy"><figcaption>Foto publicada pela loja no Instagram</figcaption></figure>
+    <figure class="mq-it"><img src="img/c2.webp" alt="Entrega de scooter elétrica do Universo das Bikes" width="600" height="800" loading="lazy"><figcaption>Foto publicada pela loja no Instagram</figcaption></figure>
+    <figure class="mq-it"><img src="img/c3.webp" alt="Cliente satisfeita com a scooter X13" width="600" height="800" loading="lazy"><figcaption>Foto publicada pela loja no Instagram</figcaption></figure>
+    <figure class="mq-it"><img src="img/c4.webp" alt="Cliente com a scooter elétrica do Universo das Bikes" width="600" height="800" loading="lazy"><figcaption>Foto publicada pela loja no Instagram</figcaption></figure>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="por-que">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <h2>Por que o <span>Universo</span></h2>
+    </div>
+    <div class="whys reveal">
+      <div class="why">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <b>16 anos de estrada</b>
+        <p>Uma das lojas mais tradicionais de Duque de Caxias em veículos elétricos, com clientes em toda a região.</p>
+      </div>
+      <div class="why">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+        <b>Receba em casa</b>
+        <p>Escolheu o modelo no WhatsApp, a loja entrega na sua residência. Sem burocracia e sem sair de casa.</p>
+      </div>
+      <div class="why">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+        <b>Adeus, gasolina</b>
+        <p>Modelos elétricos econômicos, fáceis de pilotar e suaves de manter. O abastecimento vira tomada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="wrap reveal">
+    <h2>Escolheu a sua? <span>Chama a loja</span></h2>
+    <p class="addr"><b>Estrada de Xerém, 95</b> · Xerém · Duque de Caxias - RJ</p>
+    <p class="addr"><a href="https://www.google.com/maps/search/?api=1&query=Estrada+de+Xer%C3%A9m+95+Duque+de+Caxias" target="_blank" rel="noopener" style="text-decoration:underline">Ver no mapa</a></p>
+    <div class="ct-row">
+      <a class="btn btn-wa" href="https://wa.me/5521985685033?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Universo%20das%20Bikes%20e%20quero%20falar%20com%20a%20loja." target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+        Falar com a loja
+      </a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/_universodasbikesrj_/" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor" stroke="none"/></svg>
+        @_universodasbikesrj_
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <img src="img/logo.png" alt="Universo das Bikes" width="512" height="512" loading="lazy">
+      <div class="soc">
+        <a href="https://wa.me/5521985685033" target="_blank" rel="noopener" aria-label="WhatsApp do Universo das Bikes">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFC632" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+        </a>
+        <a href="https://www.instagram.com/_universodasbikesrj_/" target="_blank" rel="noopener" aria-label="Instagram do Universo das Bikes">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFC632" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1.3" fill="#FFC632" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+    <small>Universo das Bikes · Estrada de Xerém, 95, Xerém, Duque de Caxias - RJ. WhatsApp da loja divulgado no Instagram oficial.<br>
+    Fotos de produtos e de clientes publicadas pela própria loja no Instagram, com edição de fundo nas fotos de produto.</small>
+    <span class="demo">Demo feita pela Próxima IA</span>
+  </div>
+</footer>
+
+<div id="ck" role="dialog" aria-label="Aviso de cookies">
+  <p><b>Cookies e privacidade.</b> Esta página usa apenas armazenamento local para lembrar sua escolha. Nenhum dado é enviado a terceiros (LGPD).</p>
+  <div class="row">
+    <button class="ok" id="ckOk">Aceitar</button>
+    <button id="ckNo">Recusar</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // starfield
+  var st=document.getElementById('stars'), n=window.innerWidth<700?46:90, html='';
+  for(var i=0;i<n;i++){
+    html+='<i style="left:'+(Math.random()*100)+'%;top:'+(Math.random()*100)+'%;animation-delay:'+(Math.random()*3)+'s;animation-duration:'+(2+Math.random()*3)+'s"></i>';
+  }
+  st.innerHTML=html;
+
+  // reveal on scroll
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); }});
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // model dock: swap hero product + reactive background
+  var imgs=document.querySelectorAll('#heroProduct img');
+  var btns=document.querySelectorAll('.dock button');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){ x.classList.toggle('on',x===b); x.setAttribute('aria-selected',x===b); });
+      document.body.className='m-'+b.dataset.m;
+      imgs.forEach(function(im){ im.classList.toggle('on', im.alt.toLowerCase().indexOf(b.dataset.m)>-1); });
+    });
+  });
+
+  // hero product gentle parallax on scroll
+  if(!reduced){
+    var hp=document.getElementById('heroProduct'), ticking=false;
+    window.addEventListener('scroll',function(){
+      if(ticking) return; ticking=true;
+      requestAnimationFrame(function(){
+        var y=window.scrollY;
+        if(y<window.innerHeight*1.2){ hp.style.transform='translateY('+(y*0.18)+'px)'; }
+        ticking=false;
+      });
+    },{passive:true});
+  }
+
+  // marquee loop
+  var mq=document.getElementById('mq'); mq.innerHTML+=mq.innerHTML;
+
+  // cookie banner
+  var ck=document.getElementById('ck');
+  try{ if(!localStorage.getItem('ub-cookie')){ setTimeout(function(){ ck.classList.add('show'); },1600); } }
+  catch(e){ setTimeout(function(){ ck.classList.add('show'); },1600); }
+  function pick(v){ try{ localStorage.setItem('ub-cookie',v); }catch(e){} ck.classList.remove('show'); }
+  document.getElementById('ckOk').onclick=function(){pick('aceito')};
+  document.getElementById('ckNo').onclick=function(){pick('recusado')};
+})();
+</script>
+</body>
+</html>
